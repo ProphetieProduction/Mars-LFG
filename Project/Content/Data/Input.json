@@ -1,0 +1,39 @@
+{
+	"_comment": "Game actions and their default keys. Nothing here is hard-coded in C++. Player remaps are stored in GameUserSettings.",
+	"actions": [
+		{ "id": "MoveForward",  "keyboard": ["W", "Z"],            "gamepad": [] },
+		{ "id": "MoveBack",     "keyboard": ["S"],                 "gamepad": [] },
+		{ "id": "MoveLeft",     "keyboard": ["A", "Q"],            "gamepad": [] },
+		{ "id": "MoveRight",    "keyboard": ["D"],                 "gamepad": [] },
+		{ "id": "Jump",         "keyboard": ["SpaceBar"],          "gamepad": ["Gamepad_FaceButton_Bottom"] },
+		{ "id": "Sprint",       "keyboard": ["LeftShift"],         "gamepad": ["Gamepad_LeftThumbstick"] },
+		{ "id": "Use",          "keyboard": ["E"],                 "gamepad": ["Gamepad_FaceButton_Left"] },
+		{ "id": "Comp",         "keyboard": ["Tab", "C"],          "gamepad": ["Gamepad_FaceButton_Top"] },
+		{ "id": "Reply",        "keyboard": ["R"],                 "gamepad": ["Gamepad_LeftShoulder"] },
+		{ "id": "Lamp",         "keyboard": [],                 "gamepad": ["Gamepad_RightThumbstick"] },
+		{ "id": "Deploy",       "keyboard": ["F"],                 "gamepad": ["Gamepad_RightShoulder"] },
+		{ "id": "RotateLeft",   "keyboard": ["MouseScrollDown"],   "gamepad": ["Gamepad_LeftTrigger"] },
+		{ "id": "RotateRight",  "keyboard": ["MouseScrollUp"],     "gamepad": ["Gamepad_RightTrigger"] },
+		{ "id": "Brake",        "keyboard": ["SpaceBar"],          "gamepad": ["Gamepad_FaceButton_Right"] },
+		{ "id": "Boost",        "keyboard": ["LeftShift"],         "gamepad": ["Gamepad_FaceButton_Bottom"] },
+		{ "id": "Wipers",       "keyboard": ["X"],                 "gamepad": ["Gamepad_DPad_Left"] },
+		{ "id": "Pause",        "keyboard": ["Escape"],            "gamepad": ["Gamepad_Special_Right"] },
+		{ "id": "QuickSave",    "keyboard": ["F5"],                "gamepad": [] },
+		{ "id": "QuickLoad",    "keyboard": ["F9"],                "gamepad": [] },
+		{ "id": "RadioNext",    "keyboard": ["N"],                 "gamepad": ["Gamepad_DPad_Right"] },
+		{ "id": "ViewFarther",  "keyboard": ["MouseScrollDown"],   "gamepad": ["Gamepad_DPad_Down"] },
+		{ "id": "ViewCloser",   "keyboard": ["MouseScrollUp"],     "gamepad": ["Gamepad_DPad_Up"] },
+		{ "id": "Map",          "keyboard": ["M"],                 "gamepad": [] }
+	],
+	"axes": {
+		"MoveX": "Gamepad_LeftX",
+		"MoveY": "Gamepad_LeftY",
+		"LookX": "Gamepad_RightX",
+		"LookY": "Gamepad_RightY"
+	},
+	"contexts": {
+		"foot":  ["MoveForward", "MoveBack", "MoveLeft", "MoveRight", "Jump", "Sprint", "Use", "Comp", "Reply", "Lamp", "Deploy", "Pause", "QuickSave", "QuickLoad", "RadioNext", "ViewFarther", "ViewCloser", "Map"],
+		"placing": ["RotateLeft", "RotateRight", "Use", "Pause"],
+		"truck": ["MoveForward", "MoveBack", "MoveLeft", "MoveRight", "Brake", "Boost", "Wipers", "Use", "Comp", "Reply", "Pause", "QuickSave", "QuickLoad", "RadioNext", "ViewFarther", "ViewCloser", "Map"]
+	}
+}

@@ -1,0 +1,956 @@
+{
+	"_comment": "One fixed voice per character (Docs/BANDE-SON.md, section 8). Every character has a 'sex' (male or female) and make_voices.py refuses a voice of the other sex. To change a character's voice, change its line here and run Project/Outils/Voice/make_voices.py: only that character's lines are made again. 'voice' is a preset voice of the sponsor's voice generator; 'radio' puts the line through the channel (narrow band, a little grain, a beep before and after). 'lines' lists the lines spoken outside Radio.json (the departure, and Garf's lines said through the Comp); Radio.json lines are found by the tool.",
+	"model": "fal-ai/elevenlabs/tts/multilingual-v2",
+	"cast": {
+		"odette": {
+			"voice": "Matilda",
+			"sex": "female",
+			"stability": 0.6,
+			"similarity": 0.75,
+			"style": 0.15,
+			"speed": 0.95,
+			"radio": true,
+			"about": "Commander in orbit: warm, steady, rarely laughs, reminds rather than orders."
+		},
+		"elias": {
+			"voice": "Chris",
+			"sex": "male",
+			"stability": 0.5,
+			"similarity": 0.75,
+			"style": 0.2,
+			"speed": 1,
+			"radio": false,
+			"about": "The player: his own voice in his helmet, so no channel."
+		},
+		"lena": {
+			"voice": "Jessica",
+			"sex": "female",
+			"stability": 0.45,
+			"similarity": 0.75,
+			"style": 0.3,
+			"speed": 1.02,
+			"radio": true,
+			"about": "Astronaut on the common channel: quick, teasing."
+		},
+		"hiro": {
+			"voice": "Eric",
+			"sex": "male",
+			"stability": 0.55,
+			"similarity": 0.75,
+			"style": 0.2,
+			"speed": 1,
+			"radio": true,
+			"about": "Astronaut on the common channel: dry, practical."
+		},
+		"amara": {
+			"voice": "Sarah",
+			"sex": "female",
+			"stability": 0.55,
+			"similarity": 0.75,
+			"style": 0.2,
+			"speed": 0.98,
+			"radio": true,
+			"about": "Astronaut on the common channel: calm, careful."
+		},
+		"garf": {
+			"voice": "Daniel",
+			"sex": "male",
+			"stability": 0.7,
+			"similarity": 0.75,
+			"style": 0,
+			"speed": 0.98,
+			"radio": false,
+			"about": "The Comp, in the suit: a man's voice, even, close, never hurried; company-polite (brief 0.64: Garf gets a male voice)."
+		}
+	},
+	"lines": [
+		{
+			"who": "garf",
+			"text": "launch.truck"
+		},
+		{
+			"who": "odette",
+			"text": "launch.go"
+		},
+		{
+			"who": "elias",
+			"text": "launch.ready"
+		},
+		{
+			"who": "garf",
+			"text": "launch.3"
+		},
+		{
+			"who": "garf",
+			"text": "launch.2"
+		},
+		{
+			"who": "garf",
+			"text": "launch.1"
+		},
+		{
+			"who": "garf",
+			"text": "launch.ignition"
+		},
+		{
+			"who": "garf",
+			"text": "comp.hint.5"
+		},
+		{
+			"who": "garf",
+			"text": "comp.hint.6"
+		},
+		{
+			"who": "garf",
+			"text": "comp.hint.7"
+		},
+		{
+			"who": "garf",
+			"text": "comp.where.Capsule"
+		},
+		{
+			"who": "garf",
+			"text": "comp.where.Wreck"
+		},
+		{
+			"who": "garf",
+			"text": "comp.where.Truck"
+		},
+		{
+			"who": "garf",
+			"text": "comp.where.Drill1"
+		},
+		{
+			"who": "garf",
+			"text": "comp.where.Drill2"
+		},
+		{
+			"who": "garf",
+			"text": "comp.where.HubPile"
+		},
+		{
+			"who": "garf",
+			"text": "comp.where.ReturnShip"
+		},
+		{
+			"who": "garf",
+			"text": "comp.intro.2"
+		},
+		{
+			"who": "garf",
+			"text": "comp.intro.3"
+		},
+		{
+			"who": "garf",
+			"text": "comp.intro.3.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "comp.intro.3.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.intro.4"
+		},
+		{
+			"who": "garf",
+			"text": "comp.intro.4.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.o2"
+		},
+		{
+			"who": "garf",
+			"text": "comp.o2.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.o5"
+		},
+		{
+			"who": "garf",
+			"text": "comp.o6"
+		},
+		{
+			"who": "garf",
+			"text": "comp.o7"
+		},
+		{
+			"who": "garf",
+			"text": "comp.o7.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "comp.o7.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.storm.shelter"
+		},
+		{
+			"who": "garf",
+			"text": "comp.storm.now"
+		},
+		{
+			"who": "garf",
+			"text": "comp.suit.alarm"
+		},
+		{
+			"who": "garf",
+			"text": "comp.suit.leak"
+		},
+		{
+			"who": "garf",
+			"text": "comp.glass.broken"
+		},
+		{
+			"who": "garf",
+			"text": "comp.suit.recharged"
+		},
+		{
+			"who": "garf",
+			"text": "comp.truck.ready"
+		},
+		{
+			"who": "garf",
+			"text": "comp.fuel.start"
+		},
+		{
+			"who": "garf",
+			"text": "comp.fuel.done"
+		},
+		{
+			"who": "garf",
+			"text": "comp.where.Refinery1"
+		},
+		{
+			"who": "garf",
+			"text": "comp.where.Refinery2"
+		},
+		{
+			"who": "garf",
+			"text": "comp.where.TunnelCrates"
+		},
+		{
+			"who": "garf",
+			"text": "comp.lamp.found"
+		},
+		{
+			"who": "garf",
+			"text": "comp.panels.dug"
+		},
+		{
+			"who": "garf",
+			"text": "comp.wake.first.exploration"
+		},
+		{
+			"who": "elias",
+			"text": "player.wake.first.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "comp.ring.first.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "comp.intro.1.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "comp.intro.2.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "comp.intro.4.exploration"
+		},
+		{
+			"who": "elias",
+			"text": "player.crew.launch.exploration"
+		},
+		{
+			"who": "elias",
+			"text": "player.alone.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "comp.storm.shelter.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "comp.storm.now.exploration"
+		},
+		{
+			"who": "elias",
+			"text": "player.rescue.gasp.exploration"
+		},
+		{
+			"who": "elias",
+			"text": "player.rescue.wake.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "comp.glass.broken.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "comp.glass.needtools.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "comp.glass.lost.exploration"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.gn.odette.exploration.1"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.gn.odette.exploration.2"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.gn.odette.exploration.3"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.gn.odette.exploration.4"
+		},
+		{
+			"who": "odette",
+			"text": "launch.go.exploration"
+		},
+		{
+			"who": "elias",
+			"text": "launch.ready.exploration"
+		},
+		{
+			"who": "lena",
+			"text": "dlg.orbit.1.exploration"
+		},
+		{
+			"who": "hiro",
+			"text": "dlg.orbit.2.exploration"
+		},
+		{
+			"who": "amara",
+			"text": "dlg.orbit.3.exploration"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.orbit.4.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "comp.wake.first"
+		},
+		{
+			"who": "elias",
+			"text": "player.wake.first"
+		},
+		{
+			"who": "garf",
+			"text": "comp.ring.first"
+		},
+		{
+			"who": "elias",
+			"text": "player.crew.launch"
+		},
+		{
+			"who": "elias",
+			"text": "player.alone"
+		},
+		{
+			"who": "elias",
+			"text": "player.rescue.gasp"
+		},
+		{
+			"who": "elias",
+			"text": "player.rescue.wake"
+		},
+		{
+			"who": "garf",
+			"text": "comp.glass.needtools"
+		},
+		{
+			"who": "garf",
+			"text": "comp.glass.lost"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.gn.odette.survival.1"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.gn.odette.survival.2"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.gn.odette.survival.3"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.gn.odette.survival.4"
+		},
+		{
+			"who": "lena",
+			"text": "dlg.orbit.1"
+		},
+		{
+			"who": "hiro",
+			"text": "dlg.orbit.2"
+		},
+		{
+			"who": "amara",
+			"text": "dlg.orbit.3"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.orbit.4"
+		},
+		{
+			"who": "garf",
+			"text": "comp.wake.first.extreme"
+		},
+		{
+			"who": "elias",
+			"text": "player.wake.first.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.ring.first.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.intro.1.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.intro.2.extreme"
+		},
+		{
+			"who": "elias",
+			"text": "player.crew.launch.extreme"
+		},
+		{
+			"who": "elias",
+			"text": "player.alone.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.storm.shelter.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.storm.now.extreme"
+		},
+		{
+			"who": "elias",
+			"text": "player.rescue.gasp.extreme"
+		},
+		{
+			"who": "elias",
+			"text": "player.rescue.wake.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.glass.broken.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.glass.needtools.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.glass.lost.extreme"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.gn.odette.extreme.1"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.gn.odette.extreme.2"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.gn.odette.extreme.3"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.gn.odette.extreme.4"
+		},
+		{
+			"who": "garf",
+			"text": "launch.truck.extreme"
+		},
+		{
+			"who": "odette",
+			"text": "launch.go.extreme"
+		},
+		{
+			"who": "elias",
+			"text": "launch.ready.extreme"
+		},
+		{
+			"who": "lena",
+			"text": "dlg.orbit.1.extreme"
+		},
+		{
+			"who": "hiro",
+			"text": "dlg.orbit.2.extreme"
+		},
+		{
+			"who": "amara",
+			"text": "dlg.orbit.3.extreme"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.orbit.4.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.ring.2"
+		},
+		{
+			"who": "garf",
+			"text": "comp.ring.2.extreme"
+		},
+		{
+			"who": "lena",
+			"text": "dlg.gn.lena.orbit.1"
+		},
+		{
+			"who": "lena",
+			"text": "dlg.gn.lena.orbit.2"
+		},
+		{
+			"who": "lena",
+			"text": "dlg.gn.lena.orbit.3"
+		},
+		{
+			"who": "hiro",
+			"text": "dlg.gn.hiro.orbit.1"
+		},
+		{
+			"who": "hiro",
+			"text": "dlg.gn.hiro.orbit.2"
+		},
+		{
+			"who": "hiro",
+			"text": "dlg.gn.hiro.orbit.3"
+		},
+		{
+			"who": "amara",
+			"text": "dlg.gn.amara.orbit.1"
+		},
+		{
+			"who": "amara",
+			"text": "dlg.gn.amara.orbit.2"
+		},
+		{
+			"who": "amara",
+			"text": "dlg.gn.amara.orbit.3"
+		},
+		{
+			"who": "elias",
+			"text": "dlg.gn.player.alone.1"
+		},
+		{
+			"who": "elias",
+			"text": "dlg.gn.player.alone.2"
+		},
+		{
+			"who": "elias",
+			"text": "dlg.gn.player.alone.3"
+		},
+		{
+			"who": "elias",
+			"text": "dlg.gn.player.alone.4"
+		},
+		{
+			"who": "elias",
+			"text": "dlg.gn.player.alone.5"
+		},
+		{
+			"who": "garf",
+			"text": "comp.wake.1.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.wake.2.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.wake.3.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.wake.4.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "comp.wake.5.extreme"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.1"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.1.exploration"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.1.extreme"
+		},
+		{
+			"who": "elias",
+			"text": "arc.player.1"
+		},
+		{
+			"who": "elias",
+			"text": "arc.player.1.exploration"
+		},
+		{
+			"who": "elias",
+			"text": "arc.player.1.extreme"
+		},
+		{
+			"who": "elias",
+			"text": "arc.player.1b"
+		},
+		{
+			"who": "elias",
+			"text": "arc.player.1b.exploration"
+		},
+		{
+			"who": "elias",
+			"text": "arc.player.1b.extreme"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.1"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.1.exploration"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.1.extreme"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.2"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.2.exploration"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.2.extreme"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.2"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.2.exploration"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.2.extreme"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.2r"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.2r.exploration"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.2r.extreme"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.2n"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.2n.exploration"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.2n.extreme"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.2"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.2.exploration"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.2.extreme"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.2r"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.2r.exploration"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.2r.extreme"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.3"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.3.exploration"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.3.extreme"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.3"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.3.exploration"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.3.extreme"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.3r"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.3r.exploration"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.3r.extreme"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.3n"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.3n.exploration"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.3n.extreme"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.3"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.3.exploration"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.3.extreme"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.3r"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.3r.exploration"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.3r.extreme"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.3n"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.3n.exploration"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.3n.extreme"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.4"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.4.exploration"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.4.extreme"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.4"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.4.exploration"
+		},
+		{
+			"who": "hiro",
+			"text": "arc.hiro.4.extreme"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.3"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.3.exploration"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.3.extreme"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.3r"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.3r.exploration"
+		},
+		{
+			"who": "odette",
+			"text": "arc.odette.3r.extreme"
+		},
+		{
+			"who": "elias",
+			"text": "arc.player.3"
+		},
+		{
+			"who": "elias",
+			"text": "arc.player.3.exploration"
+		},
+		{
+			"who": "elias",
+			"text": "arc.player.3.extreme"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.4"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.4.exploration"
+		},
+		{
+			"who": "amara",
+			"text": "arc.amara.4.extreme"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.5"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.5.exploration"
+		},
+		{
+			"who": "lena",
+			"text": "arc.lena.5.extreme"
+		},
+		{
+			"who": "garf",
+			"text": "arc.garf.1"
+		},
+		{
+			"who": "garf",
+			"text": "arc.garf.1.exploration"
+		},
+		{
+			"who": "garf",
+			"text": "arc.garf.1.extreme"
+		},
+		{
+			"who": "lena",
+			"text": "dlg.orbit.1.arc"
+		},
+		{
+			"who": "lena",
+			"text": "dlg.orbit.1.arc.exploration"
+		},
+		{
+			"who": "lena",
+			"text": "dlg.orbit.1.arc.extreme"
+		},
+		{
+			"who": "hiro",
+			"text": "dlg.orbit.2.arc"
+		},
+		{
+			"who": "hiro",
+			"text": "dlg.orbit.2.arc.exploration"
+		},
+		{
+			"who": "hiro",
+			"text": "dlg.orbit.2.arc.extreme"
+		},
+		{
+			"who": "amara",
+			"text": "dlg.orbit.3.arc"
+		},
+		{
+			"who": "amara",
+			"text": "dlg.orbit.3.arc.exploration"
+		},
+		{
+			"who": "amara",
+			"text": "dlg.orbit.3.arc.extreme"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.orbit.4.arc"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.orbit.4.arc.exploration"
+		},
+		{
+			"who": "odette",
+			"text": "dlg.orbit.4.arc.extreme"
+		},
+		{
+			"who": "elias",
+			"text": "launch.ready.arc"
+		},
+		{
+			"who": "elias",
+			"text": "launch.ready.arc.exploration"
+		},
+		{
+			"who": "elias",
+			"text": "launch.ready.arc.extreme"
+		}
+	]
+}

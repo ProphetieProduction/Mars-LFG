@@ -1,0 +1,98 @@
+{
+  "_comment": "Brief 3.35: city meshes from Rodin, by cityPlan parcel type. kit = folded 3x2x2 m transport crate; final = the building standing (real size, fitted to its parcel). Read by MJCityMeshes.cpp. 'drill' is the ice drill, never a tunnel machine. Sources: Docs/Art/Import/City335, importer Outils/City/import_city_rodin.py.",
+  "meshes": {
+    "solar": {
+      "kit": "/Game/Art/City/solar_kit/SM_City_solar_kit.SM_City_solar_kit"
+    },
+    "battery": {
+      "kit": "/Game/Art/City/battery_kit/SM_City_battery_kit.SM_City_battery_kit"
+    },
+    "charge": {
+      "kit": "/Game/Art/City/charge_kit/SM_City_charge_kit.SM_City_charge_kit"
+    },
+    "refinery": {
+      "kit": "/Game/Art/City/refinery_kit/SM_City_refinery_kit.SM_City_refinery_kit"
+    },
+    "drill": {
+      "kit": "/Game/Art/City/drill_kit/SM_City_drill_kit.SM_City_drill_kit"
+    },
+    "greenhouse": {
+      "kit": "/Game/Art/City/greenhouse_kit/SM_City_greenhouse_kit.SM_City_greenhouse_kit"
+    },
+    "quarters": {
+      "kit": "/Game/Art/City/quarters_kit/SM_City_quarters_kit.SM_City_quarters_kit"
+    },
+    "hub": {
+      "kit": "/Game/Art/City/hub_kit/SM_City_hub_kit.SM_City_hub_kit"
+    },
+    "robot_depot": {
+      "kit": "/Game/Art/City/robot_depot_kit/SM_City_robot_depot_kit.SM_City_robot_depot_kit"
+    },
+    "reactor": {
+      "kit": "/Game/Art/City/reactor_kit/SM_City_reactor_kit.SM_City_reactor_kit",
+      "final": "/Game/Art/City/reactor_final/SM_City_reactor_final.SM_City_reactor_final"
+    },
+    "fuel_farm": {
+      "kit": "/Game/Art/City/fuel_farm_kit/SM_City_fuel_farm_kit.SM_City_fuel_farm_kit",
+      "final": "/Game/Art/City/fuel_farm_final/SM_City_fuel_farm_final.SM_City_fuel_farm_final"
+    },
+    "ice_station": {
+      "kit": "/Game/Art/City/ice_station_kit/SM_City_ice_station_kit.SM_City_ice_station_kit",
+      "final": "/Game/Art/City/ice_station_final/SM_City_ice_station_final.SM_City_ice_station_final"
+    },
+    "tbm_yard": {
+      "kit": "/Game/Art/City/tbm_yard_kit/SM_City_tbm_yard_kit.SM_City_tbm_yard_kit",
+      "final": "/Game/Art/City/tbm_yard_final/SM_City_tbm_yard_final.SM_City_tbm_yard_final"
+    },
+    "civic": {
+      "kit": "/Game/Art/City/civic_kit/SM_City_civic_kit.SM_City_civic_kit",
+      "final": "/Game/Art/City/civic_final/SM_City_civic_final.SM_City_civic_final"
+    },
+    "memorial": {
+      "kit": "/Game/Art/City/memorial_kit/SM_City_memorial_kit.SM_City_memorial_kit",
+      "final": "/Game/Art/City/memorial_final/SM_City_memorial_final.SM_City_memorial_final"
+    },
+    "terminal": {
+      "kit": "/Game/Art/City/terminal_kit/SM_City_terminal_kit.SM_City_terminal_kit",
+      "final": "/Game/Art/City/terminal_final/SM_City_terminal_final.SM_City_terminal_final"
+    },
+    "recycling": {
+      "kit": "/Game/Art/City/recycling_kit/SM_City_recycling_kit.SM_City_recycling_kit",
+      "final": "/Game/Art/City/recycling_final/SM_City_recycling_final.SM_City_recycling_final"
+    },
+    "comms": {
+      "kit": "/Game/Art/City/comms_kit/SM_City_comms_kit.SM_City_comms_kit",
+      "final": "/Game/Art/City/comms_final/SM_City_comms_final.SM_City_comms_final"
+    }
+  },
+  "builds": {
+    "Greenhouse": "greenhouse",
+    "SolarA": "solar",
+    "SolarB": "solar",
+    "Quarters": "quarters",
+    "ChargeStation": "charge"
+  },
+  "yard": {
+    "_comment": "Kits beside the hub pile, on its back side. A build id shows while that build is Stored; a type is stock and always shows.",
+    "stepM": 4.0,
+    "rowStepM": 4.5,
+    "perRow": 7,
+    "yaw": 0,
+    "kits": [
+      "Greenhouse",
+      "Quarters",
+      "SolarA",
+      "SolarB",
+      "ChargeStation",
+      "reactor",
+      "fuel_farm",
+      "ice_station",
+      "tbm_yard",
+      "civic",
+      "memorial",
+      "terminal",
+      "recycling",
+      "comms"
+    ]
+  }
+}

@@ -1,0 +1,1788 @@
+{
+	"_note": "Who speaks, and when (Docs/BRIEF-FABLE.md, Docs/BRIEF-OPUS.md, Docs/Radio.md, Docs/SCRIPT.md). One entry is one exchange. 'on' is 'objective' (said when that objective is reached, 'value' = its number) or 'event' ('value' = the event the game raises). 'delay' is in seconds. Each line has 'who' (odette = image from orbit; lena, hiro, amara = common radio channel; garf = the Comp, on the suit; elias = the player's own line). Communications go through the GarfLink constellation, supplies come by Garf drop: named now and then, not in every line and 'text', a Lang key. A line with 'reply': true is Elias's: it is said only if the player presses the Reply action; if he does not, the rest of the exchange is dropped and 'noreply' (a Lang key, optional) is said by the other side. The five lines of Docs/Radio.md were the minimum; these exchanges build on their tone.",
+	"exchanges": [
+		{
+			"id": "morning",
+			"on": "objective",
+			"value": "2",
+			"delay": 6,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.morning.1"
+				},
+				{
+					"who": "lena",
+					"text": "dlg.morning.2"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.morning.3",
+					"reply": true,
+					"noreply": "dlg.morning.none"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.morning.4"
+				}
+			]
+		},
+		{
+			"id": "bulletin",
+			"on": "event",
+			"value": "bulletin",
+			"delay": 1,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.bulletin.1"
+				},
+				{
+					"who": "hiro",
+					"text": "dlg.bulletin.2"
+				}
+			]
+		},
+		{
+			"id": "truck",
+			"on": "event",
+			"value": "truck_in",
+			"delay": 4,
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.truck.1"
+				},
+				{
+					"who": "hiro",
+					"text": "dlg.truck.2"
+				}
+			]
+		},
+		{
+			"id": "drills",
+			"on": "objective",
+			"value": "5",
+			"delay": 10,
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.drills.1"
+				},
+				{
+					"who": "amara",
+					"text": "dlg.drills.2"
+				},
+				{
+					"who": "amara",
+					"text": "dlg.drills.3"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.drills.4",
+					"reply": true
+				},
+				{
+					"who": "amara",
+					"text": "dlg.drills.5"
+				}
+			]
+		},
+		{
+			"id": "hub",
+			"on": "objective",
+			"value": "6",
+			"delay": 10,
+			"lines": [
+				{
+					"who": "amara",
+					"text": "dlg.hub.1"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.hub.2"
+				},
+				{
+					"who": "lena",
+					"text": "dlg.hub.3"
+				}
+			]
+		},
+		{
+			"id": "fuel",
+			"on": "objective",
+			"value": "7",
+			"delay": 10,
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.fuel.1"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.fuel.2"
+				},
+				{
+					"who": "hiro",
+					"text": "dlg.fuel.3"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.fuel.4",
+					"reply": true
+				},
+				{
+					"who": "odette",
+					"text": "dlg.fuel.5"
+				}
+			]
+		},
+		{
+			"id": "storm_warning",
+			"on": "event",
+			"value": "storm_warning",
+			"delay": 1,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.storm.1"
+				},
+				{
+					"who": "lena",
+					"text": "dlg.storm.2"
+				}
+			],
+			"modes": [
+				0
+			]
+		},
+		{
+			"id": "storm",
+			"on": "event",
+			"value": "storm",
+			"delay": 6,
+			"lines": [
+				{
+					"who": "amara",
+					"text": "dlg.storm.3"
+				}
+			],
+			"modes": [
+				0
+			]
+		},
+		{
+			"id": "evac_2",
+			"on": "event",
+			"value": "storm_warning",
+			"delay": 8,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.evac2.1"
+				},
+				{
+					"who": "amara",
+					"text": "dlg.evac2.2"
+				},
+				{
+					"who": "lena",
+					"text": "dlg.evac2.3"
+				}
+			],
+			"modes": [
+				2
+			]
+		},
+		{
+			"id": "evac_3",
+			"on": "event",
+			"value": "storm",
+			"delay": 6,
+			"lines": [
+				{
+					"who": "amara",
+					"text": "dlg.evac3.1"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.evac3.2"
+				}
+			],
+			"modes": [
+				2
+			]
+		},
+		{
+			"id": "evac_4",
+			"on": "event",
+			"value": "evac_4",
+			"delay": 3,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.evac4.1"
+				},
+				{
+					"who": "hiro",
+					"text": "dlg.evac4.2"
+				}
+			],
+			"modes": []
+		},
+		{
+			"id": "suit_alarm",
+			"on": "event",
+			"value": "suit_alarm",
+			"delay": 5,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.suit.alarm.1"
+				}
+			]
+		},
+		{
+			"id": "suit_leak",
+			"on": "event",
+			"value": "suit_leak",
+			"delay": 5,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.suit.leak.1"
+				}
+			]
+		},
+		{
+			"id": "evac_glass",
+			"on": "event",
+			"value": "evac_glass",
+			"delay": 3,
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.glass.1"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.glass.2",
+					"reply": true
+				},
+				{
+					"who": "odette",
+					"text": "dlg.glass.3"
+				}
+			]
+		},
+		{
+			"id": "storm_over",
+			"on": "event",
+			"value": "storm_over",
+			"delay": 2,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.storm.4"
+				}
+			]
+		},
+		{
+			"id": "night",
+			"on": "event",
+			"value": "night",
+			"delay": 3,
+			"lines": [
+				{
+					"who": "lena",
+					"text": "dlg.night.1"
+				}
+			]
+		},
+		{
+			"id": "dawn",
+			"on": "event",
+			"value": "dawn",
+			"delay": 3,
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.dawn.1"
+				}
+			]
+		},
+		{
+			"id": "robot_joined",
+			"on": "event",
+			"value": "robot_joined",
+			"delay": 6,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.robot.1"
+				}
+			]
+		},
+		{
+			"id": "robot_found",
+			"on": "event",
+			"value": "robot_found",
+			"delay": 6,
+			"lines": [
+				{
+					"who": "elias",
+					"text": "dlg.robot.2",
+					"reply": true
+				},
+				{
+					"who": "odette",
+					"text": "dlg.robot.3"
+				},
+				{
+					"who": "amara",
+					"text": "dlg.robot.4"
+				}
+			]
+		},
+		{
+			"id": "first_build",
+			"on": "event",
+			"value": "first_build",
+			"delay": 5,
+			"lines": [
+				{
+					"who": "lena",
+					"text": "dlg.build.1"
+				}
+			]
+		},
+		{
+			"id": "tunnel_built",
+			"on": "event",
+			"value": "tunnel_built",
+			"delay": 5,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.tunnel.1"
+				}
+			]
+		},
+		{
+			"id": "truck_jump",
+			"on": "event",
+			"value": "truck_jump",
+			"delay": 2,
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.jump.1"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.jump.2",
+					"reply": true
+				},
+				{
+					"who": "odette",
+					"text": "dlg.jump.3"
+				}
+			]
+		},
+		{
+			"id": "trailer_filled",
+			"on": "event",
+			"value": "trailer_filled",
+			"delay": 4,
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.trailer.1"
+				}
+			]
+		},
+		{
+			"id": "ship_part",
+			"on": "event",
+			"value": "ship_part",
+			"delay": 4,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.ship.1"
+				}
+			]
+		},
+		{
+			"id": "ship_full",
+			"on": "event",
+			"value": "ship_full",
+			"delay": 5,
+			"lines": [
+				{
+					"who": "elias",
+					"text": "dlg.ship.2",
+					"reply": true
+				},
+				{
+					"who": "odette",
+					"text": "dlg.ship.3"
+				},
+				{
+					"who": "lena",
+					"text": "dlg.ship.4"
+				}
+			],
+			"modes": [
+				0,
+				2
+			]
+		},
+		{
+			"id": "noon_1",
+			"on": "event",
+			"value": "noon_1",
+			"delay": 0.0,
+			"modes": [
+				0
+			],
+			"lines": [
+				{
+					"who": "amara",
+					"text": "dlg.day1.noon.1"
+				},
+				{
+					"who": "lena",
+					"text": "dlg.day1.noon.2"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.day1.noon.3"
+				}
+			]
+		},
+		{
+			"id": "dawn_2",
+			"on": "event",
+			"value": "dawn_2",
+			"delay": 4.0,
+			"modes": [
+				0
+			],
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.day2.dawn.1"
+				}
+			]
+		},
+		{
+			"id": "noon_2",
+			"on": "event",
+			"value": "noon_2",
+			"delay": 0.0,
+			"modes": [
+				0
+			],
+			"lines": [
+				{
+					"who": "amara",
+					"text": "dlg.day2.noon.1"
+				}
+			]
+		},
+		{
+			"id": "dusk_2",
+			"on": "event",
+			"value": "dusk_2",
+			"delay": 0.0,
+			"modes": [
+				0
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.day2.dusk.1"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.day2.dusk.2",
+					"reply": true
+				},
+				{
+					"who": "odette",
+					"text": "dlg.day2.dusk.3"
+				}
+			]
+		},
+		{
+			"id": "noon_3",
+			"on": "event",
+			"value": "noon_3",
+			"delay": 0.0,
+			"modes": [
+				0
+			],
+			"lines": [
+				{
+					"who": "lena",
+					"text": "dlg.day3.noon.1"
+				}
+			]
+		},
+		{
+			"id": "dusk_3",
+			"on": "event",
+			"value": "dusk_3",
+			"delay": 20.0,
+			"modes": [
+				0
+			],
+			"lines": [
+				{
+					"who": "lena",
+					"text": "dlg.day3.dusk.1"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.day3.dusk.2",
+					"reply": true
+				},
+				{
+					"who": "lena",
+					"text": "dlg.day3.dusk.3"
+				}
+			]
+		},
+		{
+			"id": "dawn_4",
+			"on": "event",
+			"value": "dawn_4",
+			"delay": 0.0,
+			"modes": [
+				0,
+				1
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.day4.dawn.1"
+				}
+			]
+		},
+		{
+			"id": "dawn_5",
+			"on": "event",
+			"value": "dawn_5",
+			"delay": 0.0,
+			"modes": [
+				0
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.day5.dawn.1"
+				},
+				{
+					"who": "hiro",
+					"text": "dlg.day5.dawn.2"
+				}
+			]
+		},
+		{
+			"id": "noon_5",
+			"on": "event",
+			"value": "noon_5",
+			"delay": 0.0,
+			"modes": [
+				0
+			],
+			"lines": [
+				{
+					"who": "amara",
+					"text": "dlg.day5.noon.1"
+				}
+			]
+		},
+		{
+			"id": "dusk_5",
+			"on": "event",
+			"value": "dusk_5",
+			"delay": 20.0,
+			"modes": [
+				0
+			],
+			"lines": [
+				{
+					"who": "elias",
+					"text": "dlg.day5.dusk.1"
+				}
+			]
+		},
+		{
+			"id": "dawn_6",
+			"on": "event",
+			"value": "dawn_6",
+			"delay": 0.0,
+			"modes": [
+				0
+			],
+			"lines": [
+				{
+					"who": "garf",
+					"text": "dlg.day6.dawn.1"
+				}
+			]
+		},
+		{
+			"id": "mission_cut",
+			"on": "event",
+			"value": "mission_cut",
+			"delay": 0.0,
+			"modes": [
+				0
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.cut.1"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.cut.2"
+				},
+				{
+					"who": "lena",
+					"text": "dlg.cut.3"
+				},
+				{
+					"who": "hiro",
+					"text": "dlg.cut.4"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.cut.5",
+					"reply": true,
+					"noreply": "dlg.cut.none"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.cut.6"
+				}
+			]
+		},
+		{
+			"id": "mission_cut_2",
+			"on": "event",
+			"value": "mission_cut",
+			"delay": 10.0,
+			"modes": [
+				0,
+				1
+			],
+			"lines": [
+				{
+					"who": "garf",
+					"text": "comp.hint.cut"
+				}
+			]
+		},
+		{
+			"id": "crew_leave",
+			"on": "event",
+			"value": "crew_leave",
+			"delay": 0.0,
+			"modes": [
+				0
+			],
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.crew.leave.1"
+				},
+				{
+					"who": "lena",
+					"text": "dlg.crew.leave.2"
+				},
+				{
+					"who": "amara",
+					"text": "dlg.crew.leave.3"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.crew.leave.4",
+					"reply": true,
+					"noreply": "dlg.crew.leave.none"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.crew.leave.5"
+				}
+			]
+		},
+		{
+			"id": "crew_launch",
+			"on": "event",
+			"value": "crew_launch",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.crew.launch.1"
+				}
+			]
+		},
+		{
+			"id": "crew_launch_2",
+			"on": "event",
+			"value": "crew_launch",
+			"delay": 3.0,
+			"lines": [
+				{
+					"who": "garf",
+					"text": "comp.crew.launch"
+				}
+			]
+		},
+		{
+			"id": "crew_launch_3",
+			"on": "event",
+			"value": "crew_launch",
+			"delay": 6.0,
+			"lines": [
+				{
+					"who": "lena",
+					"text": "dlg.crew.launch.2"
+				}
+			]
+		},
+		{
+			"id": "crew_launch_4",
+			"on": "event",
+			"value": "crew_launch",
+			"delay": 9.0,
+			"lines": [
+				{
+					"who": "elias",
+					"text": "player.crew.launch"
+				}
+			]
+		},
+		{
+			"id": "crew_orbit",
+			"on": "event",
+			"value": "crew_orbit",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.crew.orbit.1"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.crew.orbit.2"
+				}
+			]
+		},
+		{
+			"id": "crew_orbit_alone",
+			"on": "event",
+			"value": "crew_orbit",
+			"delay": 30.0,
+			"lines": [
+				{
+					"who": "player",
+					"text": "player.alone"
+				}
+			]
+		},
+		{
+			"id": "overstay_1",
+			"on": "event",
+			"value": "overstay_1",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.overstay.1"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.overstay.1r",
+					"reply": true,
+					"noreply": "dlg.overstay.1n"
+				}
+			]
+		},
+		{
+			"id": "overstay_2",
+			"on": "event",
+			"value": "overstay_2",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.overstay.2"
+				},
+				{
+					"who": "hiro",
+					"text": "dlg.overstay.2b"
+				}
+			]
+		},
+		{
+			"id": "overstay_3",
+			"on": "event",
+			"value": "overstay_3",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.overstay.3"
+				},
+				{
+					"who": "lena",
+					"text": "dlg.overstay.3b"
+				}
+			]
+		},
+		{
+			"id": "storm_eve",
+			"on": "event",
+			"value": "storm_eve",
+			"delay": 0.0,
+			"modes": [
+				0,
+				1
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.storm.eve.1"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.storm.eve.2",
+					"reply": true
+				}
+			]
+		},
+		{
+			"id": "storm_peak",
+			"on": "event",
+			"value": "storm_peak",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.storm.peak.1"
+				}
+			]
+		},
+		{
+			"id": "storm_peak_2",
+			"on": "event",
+			"value": "storm_peak",
+			"delay": 4.0,
+			"lines": [
+				{
+					"who": "garf",
+					"text": "dlg.storm.link"
+				}
+			]
+		},
+		{
+			"id": "storm2_warning",
+			"on": "event",
+			"value": "storm2_warning",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.storm2.1"
+				}
+			]
+		},
+		{
+			"id": "storm2_over",
+			"on": "event",
+			"value": "storm2_over",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.storm2.2"
+				}
+			]
+		},
+		{
+			"id": "shelter_in",
+			"on": "event",
+			"value": "shelter_in",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "garf",
+					"text": "comp.shelter.in"
+				}
+			]
+		},
+		{
+			"id": "shelter_unpowered",
+			"on": "event",
+			"value": "shelter_unpowered",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "garf",
+					"text": "comp.shelter.nopower"
+				}
+			]
+		},
+		{
+			"id": "storm_outside",
+			"on": "event",
+			"value": "storm_outside",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "garf",
+					"text": "comp.storm.outside"
+				}
+			]
+		},
+		{
+			"id": "pressure_lost",
+			"on": "event",
+			"value": "pressure_lost",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "garf",
+					"text": "comp.pressure.lost"
+				}
+			]
+		},
+		{
+			"id": "air_low",
+			"on": "event",
+			"value": "air_low",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.air.low"
+				}
+			]
+		},
+		{
+			"id": "rescue_call",
+			"on": "event",
+			"value": "rescue_call",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.rescue.1"
+				}
+			]
+		},
+		{
+			"id": "rescue_call_2",
+			"on": "event",
+			"value": "rescue_call",
+			"delay": 8.0,
+			"lines": [
+				{
+					"who": "lena",
+					"text": "dlg.rescue.2"
+				}
+			]
+		},
+		{
+			"id": "rescue_eta",
+			"on": "event",
+			"value": "rescue_eta",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.rescue.3"
+				}
+			]
+		},
+		{
+			"id": "rescue_drop",
+			"on": "event",
+			"value": "rescue_drop",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "garf",
+					"text": "comp.rescue.drop"
+				}
+			]
+		},
+		{
+			"id": "rescue_zero",
+			"on": "event",
+			"value": "rescue_zero",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "elias",
+					"text": "player.rescue.gasp"
+				}
+			]
+		},
+		{
+			"id": "rescue_fade",
+			"on": "event",
+			"value": "rescue_fade",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "lena",
+					"text": "dlg.rescue.scream"
+				}
+			]
+		},
+		{
+			"id": "rescue_wake",
+			"on": "event",
+			"value": "rescue_wake",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "elias",
+					"text": "player.rescue.wake"
+				}
+			]
+		},
+		{
+			"id": "rescue_wake_2",
+			"on": "event",
+			"value": "rescue_wake",
+			"delay": 3.0,
+			"lines": [
+				{
+					"who": "garf",
+					"text": "comp.rescue.ok"
+				}
+			]
+		},
+		{
+			"id": "rescue_wake_3",
+			"on": "event",
+			"value": "rescue_wake",
+			"delay": 6.0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.rescue.after.1"
+				},
+				{
+					"who": "lena",
+					"text": "dlg.rescue.after.2"
+				}
+			]
+		},
+		{
+			"id": "glass_removed",
+			"on": "event",
+			"value": "glass_removed",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "garf",
+					"text": "comp.glass.removed"
+				}
+			]
+		},
+		{
+			"id": "glass_fitted",
+			"on": "event",
+			"value": "glass_fitted",
+			"delay": 0.0,
+			"lines": [
+				{
+					"who": "garf",
+					"text": "comp.glass.fitted"
+				}
+			]
+		},
+		{
+			"id": "dusk_1",
+			"on": "event",
+			"value": "dusk_1",
+			"delay": 0.0,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.day1.dusk.1"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.day1.dusk.2",
+					"reply": true
+				}
+			]
+		},
+		{
+			"id": "dawn_2_2",
+			"on": "event",
+			"value": "dawn_2",
+			"delay": 0.0,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.day2.dawn.1"
+				}
+			]
+		},
+		{
+			"id": "dawn_3",
+			"on": "event",
+			"value": "dawn_3",
+			"delay": 0.0,
+			"modes": [
+				1,
+				2
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.day3.dawn.1"
+				}
+			]
+		},
+		{
+			"id": "dusk_3_2",
+			"on": "event",
+			"value": "dusk_3",
+			"delay": 20.0,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.day3.dusk.1"
+				}
+			]
+		},
+		{
+			"id": "dawn_5_2",
+			"on": "event",
+			"value": "dawn_5",
+			"delay": 0.0,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "garf",
+					"text": "dlg.day5.dawn.1"
+				}
+			]
+		},
+		{
+			"id": "dusk_5_2",
+			"on": "event",
+			"value": "dusk_5",
+			"delay": 20.0,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "amara",
+					"text": "dlg.day5.dusk.1"
+				}
+			]
+		},
+		{
+			"id": "mission_cut_3",
+			"on": "event",
+			"value": "mission_cut",
+			"delay": 0.0,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.cut.1"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.cut.2"
+				},
+				{
+					"who": "hiro",
+					"text": "dlg.cut.3"
+				},
+				{
+					"who": "lena",
+					"text": "dlg.cut.4"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.cut.5",
+					"reply": true,
+					"noreply": "dlg.cut.none"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.cut.6"
+				}
+			]
+		},
+		{
+			"id": "crew_leave_2",
+			"on": "event",
+			"value": "crew_leave",
+			"delay": 0.0,
+			"modes": [
+				1,
+				2
+			],
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.crew.leave.1"
+				},
+				{
+					"who": "amara",
+					"text": "dlg.crew.leave.2"
+				},
+				{
+					"who": "lena",
+					"text": "dlg.crew.leave.3"
+				},
+				{
+					"who": "elias",
+					"text": "dlg.crew.leave.4",
+					"reply": true,
+					"noreply": "dlg.crew.leave.none"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.crew.leave.5"
+				}
+			]
+		},
+		{
+			"id": "overstay_4",
+			"on": "event",
+			"value": "overstay_4",
+			"delay": 0.0,
+			"modes": [
+				0,
+				1,
+				2
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.overstay.4"
+				}
+			]
+		},
+		{
+			"id": "dusk_1_2",
+			"on": "event",
+			"value": "dusk_1",
+			"delay": 0.0,
+			"modes": [
+				2
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.day1.dusk.1"
+				}
+			]
+		},
+		{
+			"id": "dawn_2_3",
+			"on": "event",
+			"value": "dawn_2",
+			"delay": 0.0,
+			"modes": [
+				2
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.day2.dawn.1"
+				},
+				{
+					"who": "hiro",
+					"text": "dlg.day2.dawn.2"
+				}
+			]
+		},
+		{
+			"id": "dusk_2_2",
+			"on": "event",
+			"value": "dusk_2",
+			"delay": 20.0,
+			"modes": [
+				2
+			],
+			"lines": [
+				{
+					"who": "lena",
+					"text": "dlg.day2.dusk.1"
+				}
+			]
+		},
+		{
+			"id": "dawn_4_2",
+			"on": "event",
+			"value": "dawn_4",
+			"delay": 0.0,
+			"modes": [
+				2
+			],
+			"lines": [
+				{
+					"who": "garf",
+					"text": "dlg.day4.dawn.1"
+				}
+			]
+		},
+		{
+			"id": "dawn_5_3",
+			"on": "event",
+			"value": "dawn_5",
+			"delay": 0.0,
+			"modes": [
+				2
+			],
+			"lines": [
+				{
+					"who": "amara",
+					"text": "dlg.day5.dawn.1"
+				}
+			]
+		},
+		{
+			"id": "comp_ring",
+			"on": "event",
+			"value": "comp_ring",
+			"delay": 0.0,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "garf",
+					"text": "comp.ring.1"
+				}
+			]
+		},
+		{
+			"id": "comp_ring_ignored_3",
+			"on": "event",
+			"value": "comp_ring_ignored_3",
+			"delay": 0.0,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.egg.tab.1"
+				}
+			]
+		},
+		{
+			"id": "comp_ring_ignored_3_2",
+			"on": "event",
+			"value": "comp_ring_ignored_3",
+			"delay": 2.5,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.egg.tab.2"
+				}
+			]
+		},
+		{
+			"id": "module_unfolded",
+			"on": "event",
+			"value": "module_unfolded",
+			"delay": 0.0,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "dlg.build.unfold.1"
+				}
+			]
+		},
+		{
+			"id": "storm_warning_s",
+			"on": "event",
+			"value": "storm_warning",
+			"delay": 1,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "odette",
+					"text": "dlg.storm.1"
+				},
+				{
+					"who": "amara",
+					"text": "dlg.storm.2"
+				}
+			]
+		},
+		{
+			"id": "storm_s",
+			"on": "event",
+			"value": "storm",
+			"delay": 6,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "lena",
+					"text": "dlg.storm.3"
+				}
+			]
+		},
+		{
+			"id": "ship_full_s",
+			"on": "event",
+			"value": "ship_full",
+			"delay": 5,
+			"modes": [
+				1
+			],
+			"lines": [
+				{
+					"who": "elias",
+					"text": "dlg.ship.2",
+					"reply": true
+				},
+				{
+					"who": "odette",
+					"text": "dlg.ship.3"
+				},
+				{
+					"who": "hiro",
+					"text": "dlg.ship.4"
+				}
+			]
+		},
+		{
+			"id": "morning_hint",
+			"on": "objective",
+			"value": "2",
+			"delay": 16,
+			"lines": [
+				{
+					"who": "garf",
+					"text": "comp.hint.cut"
+				}
+			],
+			"modes": [
+				2
+			]
+		},
+		{
+			"id": "orbit_reached",
+			"on": "event",
+			"value": "orbit_reached",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "lena",
+					"text": "dlg.orbit.1"
+				},
+				{
+					"who": "hiro",
+					"text": "dlg.orbit.2"
+				},
+				{
+					"who": "amara",
+					"text": "dlg.orbit.3"
+				},
+				{
+					"who": "odette",
+					"text": "dlg.orbit.4"
+				}
+			]
+		},
+		{
+			"id": "arc.amara.1",
+			"on": "event",
+			"value": "bulletin",
+			"delay": 90,
+			"lines": [
+				{
+					"who": "amara",
+					"text": "arc.amara.1"
+				}
+			],
+			"minSol": 1
+		},
+		{
+			"id": "arc.player.1",
+			"on": "objective",
+			"value": "3",
+			"delay": 8,
+			"lines": [
+				{
+					"who": "player",
+					"text": "arc.player.1"
+				},
+				{
+					"who": "lena",
+					"text": "arc.player.1b"
+				}
+			],
+			"minSol": 1
+		},
+		{
+			"id": "arc.player.3",
+			"on": "event",
+			"value": "arc.player.3",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "player",
+					"text": "arc.player.3"
+				}
+			],
+			"minSol": 4
+		},
+		{
+			"id": "arc.odette.1",
+			"on": "event",
+			"value": "arc.odette.1",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "arc.odette.1"
+				}
+			],
+			"minSol": 1
+		},
+		{
+			"id": "arc.amara.2",
+			"on": "event",
+			"value": "arc.amara.2",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "amara",
+					"text": "arc.amara.2"
+				}
+			],
+			"minSol": 3,
+			"after": "arc.odette.1"
+		},
+		{
+			"id": "arc.hiro.2",
+			"on": "event",
+			"value": "arc.hiro.2",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "arc.hiro.2"
+				},
+				{
+					"who": "player",
+					"text": "arc.hiro.2r",
+					"reply": true,
+					"noreply": "arc.hiro.2n"
+				}
+			],
+			"minSol": 3,
+			"after": "arc.amara.2"
+		},
+		{
+			"id": "arc.odette.2",
+			"on": "event",
+			"value": "arc.odette.2",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "arc.odette.2"
+				},
+				{
+					"who": "player",
+					"text": "arc.odette.2r",
+					"reply": true
+				}
+			],
+			"minSol": 3,
+			"after": "arc.hiro.2"
+		},
+		{
+			"id": "arc.hiro.3",
+			"on": "event",
+			"value": "arc.hiro.3",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "arc.hiro.3"
+				}
+			],
+			"minSol": 4,
+			"after": "arc.odette.2"
+		},
+		{
+			"id": "arc.lena.3",
+			"on": "event",
+			"value": "arc.lena.3",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "lena",
+					"text": "arc.lena.3"
+				},
+				{
+					"who": "player",
+					"text": "arc.lena.3r",
+					"reply": true,
+					"noreply": "arc.lena.3n",
+					"noreplyWho": "amara"
+				}
+			],
+			"minSol": 4,
+			"after": "arc.hiro.3"
+		},
+		{
+			"id": "arc.amara.3",
+			"on": "event",
+			"value": "arc.amara.3",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "amara",
+					"text": "arc.amara.3"
+				},
+				{
+					"who": "player",
+					"text": "arc.amara.3r",
+					"reply": true,
+					"noreply": "arc.amara.3n"
+				}
+			],
+			"minSol": 4,
+			"after": "arc.lena.3"
+		},
+		{
+			"id": "arc.lena.4",
+			"on": "event",
+			"value": "arc.lena.4",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "lena",
+					"text": "arc.lena.4"
+				}
+			],
+			"minSol": 5,
+			"after": "arc.amara.3"
+		},
+		{
+			"id": "arc.odette.3",
+			"on": "event",
+			"value": "arc.odette.3",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "odette",
+					"text": "arc.odette.3"
+				},
+				{
+					"who": "player",
+					"text": "arc.odette.3r",
+					"reply": true
+				}
+			],
+			"minSol": 5,
+			"after": "arc.lena.4"
+		},
+		{
+			"id": "arc.hiro.4",
+			"on": "event",
+			"value": "arc.hiro.4",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "hiro",
+					"text": "arc.hiro.4"
+				}
+			],
+			"minSol": 5,
+			"after": "arc.lena.4"
+		},
+		{
+			"id": "arc.amara.4",
+			"on": "event",
+			"value": "arc.amara.4",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "amara",
+					"text": "arc.amara.4"
+				}
+			],
+			"minSol": 6,
+			"after": "arc.hiro.4"
+		},
+		{
+			"id": "arc.lena.5",
+			"on": "event",
+			"value": "arc.lena.5",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "lena",
+					"text": "arc.lena.5"
+				}
+			],
+			"minSol": 6,
+			"after": "arc.amara.4"
+		},
+		{
+			"id": "arc.garf.1",
+			"on": "event",
+			"value": "arc.garf.1",
+			"delay": 0,
+			"lines": [
+				{
+					"who": "garf",
+					"text": "arc.garf.1"
+				}
+			],
+			"minSol": 6,
+			"after": "arc.lena.5"
+		}
+	]
+}

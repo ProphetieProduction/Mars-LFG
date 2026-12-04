@@ -1,0 +1,66 @@
+{
+	"_comment": "The radio's five stations (N tap: next station, N held 2 s: on/off; a station's tracks play in order, then again). Cab and pocket share this list. Lost Tapes is hidden until a cassette is found: each of its tracks names that cassette and is skipped until then, or quietly if the cue is not in /Game/Audio. The weather's music when the radio is off (five loops cross-faded on the weather and the hour), and the music of the moments. A cue that is not in /Game/Audio is left out quietly; a moment without its track keeps A_Music_Menu (title, report) or plays nothing (lift-off). All tracks are original, made with Google Lyria 3 Pro via fal (pass 3.3, Docs/Art/Import/3.3/musique-3.3): see ASSETS.md. Fictional stations, no real brand.",
+	"stations": [
+		{
+			"name": "Red Vein Rock",
+			"tracks": [
+				{ "cue": "A_Song_RedVeinRock_1", "title": "Dune Runner" },
+				{ "cue": "A_Song_RedVeinRock_2", "title": "Stonecutter" },
+				{ "cue": "A_Song_RedVeinRock_3", "title": "Last Shift" }
+			]
+		},
+		{
+			"name": "Nightside 96",
+			"tracks": [
+				{ "cue": "A_Song_Nightside96_1", "title": "Colony After Dark" },
+				{ "cue": "A_Song_Nightside96_2", "title": "Airlock Lights" },
+				{ "cue": "A_Song_Nightside96_3", "title": "Ice Cap Transmission" }
+			]
+		},
+		{
+			"name": "Dustbowl Lounge",
+			"tracks": [
+				{ "cue": "A_Song_DustbowlLounge_1", "title": "Slow Orbit" },
+				{ "cue": "A_Song_DustbowlLounge_2", "title": "Cafeteria Late" },
+				{ "cue": "A_Song_DustbowlLounge_3", "title": "Dust in the Coffee" }
+			]
+		},
+		{
+			"name": "Long Basin Country",
+			"tracks": [
+				{ "cue": "A_Song_LongBasinCountry_1", "title": "Basin Road" },
+				{ "cue": "A_Song_LongBasinCountry_2", "title": "Two Moons" },
+				{ "cue": "A_Song_LongBasinCountry_3", "title": "Ridge Mailbox" }
+			]
+		},
+		{
+			"name": "Grid Seventeen",
+			"tracks": [
+				{ "cue": "A_Song_GridSeventeen_1", "title": "Break the Shaft" },
+				{ "cue": "A_Song_GridSeventeen_2", "title": "Smelter Floor" },
+				{ "cue": "A_Song_GridSeventeen_3", "title": "Night Shift Pulse" }
+			]
+		},
+		{
+			"name": "Lost Tapes",
+			"hidden": true,
+			"tracks": [
+				{ "cue": "A_Music_Title", "title": "Glass Hour", "cassette": 0 },
+				{ "cue": "A_Music_Liftoff", "title": "Burn Quiet", "cassette": 1 },
+				{ "cue": "A_Music_Menu", "title": "Low Room", "cassette": 2 }
+			]
+		}
+	],
+	"moods": {
+		"calm": "A_Music_Mood_Calm_Loop",
+		"tense": "A_Music_Mood_Tense_Loop",
+		"storm": "A_Music_Mood_Storm_Loop",
+		"blackstorm": "A_Music_Mood_Blackstorm_Loop",
+		"night": "A_Music_Mood_Night_Loop"
+	},
+	"moments": {
+		"title": "A_Music_Title",
+		"liftoff": "A_Music_Liftoff",
+		"report": "A_Music_Report"
+	}
+}

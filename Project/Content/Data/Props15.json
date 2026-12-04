@@ -1,0 +1,216 @@
+{
+ "_comment": "Brief 3.35 game props (Colette's 15 textured Rodin models), placed by MJCityMeshes.cpp. x/y metres in site frame (x north, y east), on the ground; or parent + lx/ly (local metres, x forward, y left) like Site.json. collision: box | none.",
+ "root": "/Game/Art/Props/Game15",
+ "props": [
+  {
+   "mesh": "radiocassette",
+   "yaw": 35,
+   "collision": "none",
+   "parent": "Capsule",
+   "lx": -2.6,
+   "ly": 1.0,
+   "note": "beside the capsule, opposite the hatch"
+  },
+  {
+   "mesh": "cassette_audio",
+   "yaw": 80,
+   "collision": "none",
+   "parent": "Capsule",
+   "lx": -2.5,
+   "ly": 0.45,
+   "note": "next to the radio"
+  },
+  {
+   "mesh": "lampe_chantier",
+   "yaw": 263,
+   "collision": "box",
+   "x": -51.12,
+   "y": 43.09,
+   "note": "hub work lamp"
+  },
+  {
+   "mesh": "lampe_chantier",
+   "yaw": 263,
+   "collision": "box",
+   "x": -63.03,
+   "y": 44.55,
+   "note": "hub work lamp"
+  },
+  {
+   "mesh": "rack_bonbonnes",
+   "yaw": 353,
+   "collision": "box",
+   "x": -53.85,
+   "y": 45.44,
+   "note": "O2 rack"
+  },
+  {
+   "mesh": "bonbonne_oxygene",
+   "yaw": 0,
+   "collision": "none",
+   "x": -56.32,
+   "y": 45.04,
+   "note": "O2 bottle"
+  },
+  {
+   "mesh": "bonbonne_oxygene",
+   "yaw": 20,
+   "collision": "none",
+   "x": -56.74,
+   "y": 45.69,
+   "note": "O2 bottle"
+  },
+  {
+   "mesh": "bonbonne_oxygene",
+   "yaw": 40,
+   "collision": "none",
+   "x": -57.23,
+   "y": 45.05,
+   "note": "O2 bottle"
+  },
+  {
+   "mesh": "crochet_treuil",
+   "yaw": 40,
+   "collision": "none",
+   "x": -52.45,
+   "y": 43.76,
+   "note": "winch hook and cable on the ground"
+  },
+  {
+   "mesh": "caisse_parachute",
+   "yaw": 273,
+   "collision": "box",
+   "x": -59.93,
+   "y": 45.18,
+   "note": "parachute crate"
+  },
+  {
+   "mesh": "caisse_parachute",
+   "yaw": 238,
+   "collision": "box",
+   "x": -61.47,
+   "y": 45.77,
+   "note": "parachute crate"
+  },
+  {
+   "mesh": "caisse_parachute",
+   "yaw": 323,
+   "collision": "box",
+   "x": -60.51,
+   "y": 47.06,
+   "note": "parachute crate"
+  },
+  {
+   "mesh": "antenne_parabolique",
+   "yaw": 263,
+   "collision": "box",
+   "x": -56.22,
+   "y": 50.77,
+   "note": "satellite dish by the hub"
+  },
+  {
+   "mesh": "remorque_plateau",
+   "yaw": 0,
+   "collision": "box",
+   "x": -84.0,
+   "y": -2.0,
+   "note": "flatbed trailer parked"
+  },
+  {
+   "mesh": "drop_pod",
+   "yaw": 20,
+   "collision": "box",
+   "x": 118,
+   "y": -242,
+   "note": "landed drop pod"
+  },
+  {
+   "mesh": "caisse_parachute",
+   "yaw": 35,
+   "collision": "box",
+   "x": 123,
+   "y": -237.5,
+   "note": "crate by the pod"
+  },
+  {
+   "mesh": "caisse_parachute",
+   "yaw": -50,
+   "collision": "box",
+   "x": 113.5,
+   "y": -247,
+   "note": "crate by the pod"
+  },
+  {
+   "mesh": "borne_recharge",
+   "yaw": 90,
+   "collision": "box",
+   "x": 76.5,
+   "y": 164,
+   "note": "charging post by the depot charger"
+  },
+  {
+   "mesh": "tuyau_carburant",
+   "yaw": 107.5,
+   "collision": "box",
+   "x": 233,
+   "y": 252,
+   "note": "fuel hose reel by Refinery 1"
+  },
+  {
+   "mesh": "pipeline_coude",
+   "yaw": 17.5,
+   "collision": "box",
+   "x": 270.72,
+   "y": 101.73,
+   "note": "pipeline riser, drill end"
+  },
+  {
+   "mesh": "pipeline_droite",
+   "yaw": 107.5,
+   "collision": "box",
+   "x": 269.52,
+   "y": 105.55,
+   "note": "pipeline section 1"
+  },
+  {
+   "mesh": "pipeline_droite",
+   "yaw": 107.5,
+   "collision": "box",
+   "x": 267.71,
+   "y": 111.27,
+   "note": "pipeline section 2"
+  },
+  {
+   "mesh": "pipeline_droite",
+   "yaw": 107.5,
+   "collision": "box",
+   "x": 265.9,
+   "y": 116.99,
+   "note": "pipeline section 3"
+  },
+  {
+   "mesh": "pipeline_droite",
+   "yaw": 107.5,
+   "collision": "box",
+   "x": 264.1,
+   "y": 122.71,
+   "note": "pipeline section 4"
+  },
+  {
+   "mesh": "pipeline_coude",
+   "yaw": 197.5,
+   "collision": "box",
+   "x": 262.89,
+   "y": 126.52,
+   "note": "pipeline riser, refinery end"
+  },
+  {
+   "mesh": "portail_tunnel",
+   "yaw": 90,
+   "collision": "box",
+   "x": -24,
+   "y": 245,
+   "note": "spare tunnel portal stockpiled by the TBM yard"
+  }
+ ]
+}

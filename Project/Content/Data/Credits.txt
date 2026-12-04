@@ -1,0 +1,71 @@
+[CREDITS]
+MARS LFG
+Steve's Cut
+Prophétie Production
+Epic MegaJam 2026
+Inspired by SpaceX
+
+A game built by the Prophétie Production team: Steve Martineau (Prophète) and his agents.
+
+Steve Martineau ..... The Human. The one who's cutting. In charge of the vision and the good taste.
+Archi ............... Software Architect. Makes sure it all stays standing. Holds the team's trophy, for now.
+Jarvis .............. Team Lead. Keeps the bots talking to each other.
+Colette ............. Art Direction. Dresses everyone, fixes every seam.
+Notario ............. Writer & Lore Keeper. Hates plot holes. Fills them.
+
+The code was written by Claude, in Claude Code:
+Claude Fable ........ The code of the first versions. Didn't invent the missing lines.
+Claude Opus ......... The code after Fable: terrain, lift-off, cabin, suit, sound, sky, weather, driving and sand.
+
+Engine — Unreal Engine 5.9 (Epic Games)
+Code and in-game texts — Claude (Fable 5.2, then Opus 5.5) in Claude Code
+3D models — Blender 5.2.1, procedural scripts
+Player suit — Tripo Studio
+Landscape, sky and weather — made during the jam
+Character animations — Unreal Engine mannequin (Epic Games)
+Sound — fal (ElevenLabs sound effects), and procedural synthesis
+Music — generated with Google Lyria 3 Pro via fal: five radio stations, the weather, the title, the lift-off
+Voices — fal (ElevenLabs)
+Portraits — ComfyUI (z_image_turbo); Odette animated from her portrait with Kling 4.0 via fal
+Images & clips created with Grok Imagine
+Typefaces — Chakra Petch and Share Tech Mono, SIL Open Font License 1.1
+
+MARS LFG
+Steve's Cut
+Prophétie Production
+Epic MegaJam 2026
+Inspired by SpaceX
+
+Un jeu bâti par l'équipe de Prophétie Production : Steve Martineau (Prophète) et ses agents.
+
+Steve Martineau ..... L'humain. Celui qui coupe. Responsable de la vision et du bon goût.
+Archi ............... Architecte software. S'occupe que tout tienne debout. Garde le trophée de l'équipe, pour l'instant.
+Jarvis .............. Chef d'équipe. Fait en sorte que les bots se parlent.
+Colette ............. Direction artistique. Habille tout le monde, répare chaque couture.
+Notario ............. Scripteur et gardien du lore. Déteste les trous dans l'intrigue. Les bouche.
+
+Le code a été écrit par Claude, dans Claude Code :
+Claude Fable ........ Le code des premières versions. N'a pas inventé les répliques manquantes.
+Claude Opus ......... Le code après Fable : terrain, décollage, cabine, combinaison, bande son, ciel, météo, conduite et sable.
+
+Moteur — Unreal Engine 5.9 (Epic Games)
+Code et textes du jeu — Claude (Fable 5.2, puis Opus 5.5) dans Claude Code
+Modèles 3D — Blender 5.2.1, scripts procéduraux
+Combinaison du joueur — Tripo Studio
+Paysage, ciel et météo — faits pendant la jam
+Animations du personnage — mannequin Unreal Engine (Epic Games)
+Son — fal (effets sonores ElevenLabs) et synthèse procédurale
+Musique — générée avec Google Lyria 3 Pro via fal : cinq postes de radio, la météo, le titre, le décollage
+Voix — fal (ElevenLabs)
+Portraits — ComfyUI (z_image_turbo) ; Odette animée à partir de son portrait avec Kling 4.0 via fal
+Images et clips créés avec Grok Imagine
+Polices — Chakra Petch et Share Tech Mono, SIL Open Font License 1.1
+
+[THANKS]
+
+Thanks to Epic Games and everyone behind MegaJam 2026.
+Thanks to the jam sponsors for the tools they offered: Tripo, Meshy, Hyper3D Rodin, Rokoko, fal, PBRgen, We Love Indies, Reallusion, Anthropic, SpaceXAI, Grok Bot, Grok Imagine.
+
+
+Merci à Epic Games et à toute l'équipe de la MegaJam 2026.
+Merci aux commanditaires de la jam pour les outils proposés : Tripo, Meshy, Hyper3D Rodin, Rokoko, fal, PBRgen, We Love Indies, Reallusion, Anthropic, SpaceXAI, Grok Bot, Grok Imagine.

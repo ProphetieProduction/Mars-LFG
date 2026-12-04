@@ -1,0 +1,98 @@
+{
+	"_note": "P4a: one weather table for Exploration (0), Survival (1) and Extreme (2). One minute of play is one site hour. After a survived storm the next sol is fair; at most one later storm. Loaded from MJSky.cpp via MJ::ReadJsonFile; baked defaults in MJSky.cpp if this file is missing. Times match Calendar.json radio beats (storm_eve / storm_peak / storm2_*).",
+	"modes": [
+		{
+			"mode": 0,
+			"name": "exploration",
+			"stormDrain": 2.2,
+			"suitAlarmSeconds": 180,
+			"suitLeakSeconds": 330,
+			"storms": [
+				{
+					"sol": 4,
+					"hour": 13.5,
+					"warningLead": 2.5,
+					"length": 6.5,
+					"clearing": 1.0,
+					"intensity": 0.75,
+					"speed": 0.7,
+					"fury": 0.0,
+					"furyFrom": 0.23
+				},
+				{
+					"sol": 6,
+					"hour": 13.5,
+					"warningLead": 2.5,
+					"length": 6.5,
+					"clearing": 1.0,
+					"intensity": 0.45,
+					"speed": 0.7,
+					"fury": 0.0,
+					"furyFrom": 0.5
+				}
+			]
+		},
+		{
+			"mode": 1,
+			"name": "survival",
+			"stormDrain": 3.0,
+			"suitAlarmSeconds": 120,
+			"suitLeakSeconds": 240,
+			"storms": [
+				{
+					"sol": 2,
+					"hour": 13.0,
+					"warningLead": 3.0,
+					"length": 6.0,
+					"clearing": 1.0,
+					"intensity": 0.9,
+					"speed": 1.0,
+					"fury": 0.35,
+					"furyFrom": 0.25
+				},
+				{
+					"sol": 4,
+					"hour": 13.0,
+					"warningLead": 3.0,
+					"length": 6.0,
+					"clearing": 1.0,
+					"intensity": 0.5,
+					"speed": 1.0,
+					"fury": 0.0,
+					"furyFrom": 0.5
+				}
+			]
+		},
+		{
+			"mode": 2,
+			"name": "extreme",
+			"stormDrain": 4.0,
+			"suitAlarmSeconds": 90,
+			"suitLeakSeconds": 180,
+			"storms": [
+				{
+					"sol": 1,
+					"hour": 10.5,
+					"warningLead": 3.0,
+					"length": 11.5,
+					"clearing": 1.0,
+					"intensity": 1.0,
+					"speed": 1.4,
+					"fury": 1.0,
+					"furyFrom": 0.217
+				},
+				{
+					"sol": 3,
+					"hour": 13.5,
+					"warningLead": 2.5,
+					"length": 4.5,
+					"clearing": 1.0,
+					"intensity": 0.55,
+					"speed": 1.2,
+					"fury": 0.0,
+					"furyFrom": 0.5
+				}
+			]
+		}
+	]
+}

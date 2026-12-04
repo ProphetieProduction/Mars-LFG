@@ -1,0 +1,17 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Packaged/
+
+# Visual Studio
+.vs/
+*.sln
+
+# Packaged builds live in GitHub Releases, not in git
+*.zip
+
+# Python
+__pycache__/
+*.pyc
